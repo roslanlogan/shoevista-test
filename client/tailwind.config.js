@@ -16,5 +16,5 @@ module.exports = {
       2: "2px",
     },
   },
-  plugins: [require("tailwindcss-animate-style")],
+  plugins: [require("tailwindcss-animate")],
 };
